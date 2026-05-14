@@ -1,7 +1,10 @@
 {
   "name": "toxo-phd-skills",
   "owner": { "name": "SHzzzAyys" },
-  "metadata": { "description": "弓形虫博士论文科研完整性插件" },
+  "metadata": {
+    "description": "弓形虫博士论文科研完整性插件 — 数据核查、引用验证、图注审查、写作规范、盲审防御、投稿准备、LaTeX 检查、自主审查代理",
+    "homepage": "https://github.com/SHzzzAyys/toxo-phd-skills"
+  },
   "plugins": [{
     "name": "toxo-phd-skills",
     "source": {
@@ -9,9 +12,22 @@
       "url": "https://github.com/SHzzzAyys/toxo-phd-skills.git",
       "path": "plugin"
     },
-    "version": "1.0.0",
+    "version": "1.1.0",
     "license": "MIT",
-    "keywords": ["parasitology", "toxoplasma", "phd-thesis", "research-integrity"],
+    "keywords": [
+      "parasitology",
+      "toxoplasma",
+      "phd-thesis",
+      "research-integrity",
+      "academic-writing",
+      "citation-check",
+      "data-verification",
+      "figure-audit",
+      "latex",
+      "chinese-thesis",
+      "reviewer-defense",
+      "submission-prep"
+    ],
     "category": "productivity"
   }]
 }
